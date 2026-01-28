@@ -2,7 +2,7 @@
 
 ### Cytometry in R
 
-- Location: Anthens, Greece
+- Location: Athens, Greece
 - My Favorite Fluorochrome: APC-Cy7
 - Previous Coding Experience: None
   
